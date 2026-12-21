@@ -1,5 +1,7 @@
 # Sketchbook
 
+![The sketchbook: the cover lifts on hover, then the book opens and its pages turn](docs/sketchbook-demo.gif)
+
 A hardcover, pebbled-leather sketchbook component for React by [Mia Puljic](https://www.linkedin.com/in/miapuljic).
 
 It shows a closed book whose cover lifts on hover. Click it and the book opens over a blurred backdrop, where you can flip through your artwork. Pages bend like paper and the covers turn like stiff boards. Use the arrow keys, scroll, click or drag a page corner to turn pages, and Escape or click outside to close.
