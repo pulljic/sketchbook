@@ -1,0 +1,23 @@
+{
+  "name": "sketchbook",
+  "version": "1.0.0",
+  "description": "A hardcover, pebbled-leather sketchbook component for React, with a lifting cover and soft page turns.",
+  "private": true,
+  "main": "src/Sketchbook.tsx",
+  "types": "src/Sketchbook.tsx",
+  "files": [
+    "src"
+  ],
+  "keywords": [
+    "react",
+    "sketchbook",
+    "notebook",
+    "page-turn",
+    "framer-motion"
+  ],
+  "peerDependencies": {
+    "framer-motion": "^11.0.0 || ^12.0.0",
+    "react": ">=18",
+    "react-dom": ">=18"
+  }
+}
