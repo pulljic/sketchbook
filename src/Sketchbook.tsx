@@ -10,6 +10,10 @@
  *
  * The book fills its parent, so give the parent a width and height.
  * Needs react, react-dom and framer-motion.
+ *
+ * Designed and built by Mia Puljic: https://miapuljic.framer.website
+ * Source: https://github.com/pulljic/sketchbook
+ * Copyright (c) 2026 Mia Puljic. MIT License: keep this notice in copies.
  */
 
 import * as React from "react"

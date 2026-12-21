@@ -2,6 +2,12 @@
   "name": "sketchbook",
   "version": "1.0.0",
   "description": "A hardcover, pebbled-leather sketchbook component for React, with a lifting cover and soft page turns.",
+  "author": "Mia Puljic (https://miapuljic.framer.website)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pulljic/sketchbook"
+  },
   "private": true,
   "main": "src/Sketchbook.tsx",
   "types": "src/Sketchbook.tsx",

@@ -1,6 +1,6 @@
 # Sketchbook
 
-A hardcover, pebbled-leather sketchbook component for React.
+A hardcover, pebbled-leather sketchbook component for React, designed and built by [Mia Puljic](https://miapuljic.framer.website).
 
 On the page it shows a closed book with a ribbon bookmark. When you hover, the front cover lifts. Click it and the book grows into an opened view over a blurred backdrop, where you can flip through your artwork. Pages bend and fold like paper and the covers turn like stiff boards.
 
@@ -84,3 +84,9 @@ In Next.js (App Router), the component already starts with `"use client"`, so yo
 - The default fonts fall back to Georgia unless your site loads the Redaction font. Pass `coverFont` / `noteFont` to use your own.
 - The opened view is rendered into `document.body` above everything else on the page.
 - It needs a browser to open, but server rendering the closed book is fine.
+
+## Credit and licence
+
+Designed and built by [Mia Puljic](https://miapuljic.framer.website), UX & Product Designer.
+
+Free to use, change and ship under the [MIT License](LICENSE), including in commercial work. The licence asks you to keep the copyright notice at the top of `Sketchbook.tsx`. If you use it on a site or in your portfolio, a credit and link back to Mia's portfolio is much appreciated.
