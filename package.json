@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "A hardcover, pebbled-leather sketchbook component for React, with a lifting cover and soft page turns.",
   "author": "Mia Puljic (https://www.linkedin.com/in/miapuljic)",
+  "contributors": [
+    "Mia Puljic (https://github.com/pulljic)"
+  ],
   "license": "MIT",
   "repository": {
     "type": "git",
